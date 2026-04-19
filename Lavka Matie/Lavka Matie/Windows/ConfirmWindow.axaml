@@ -1,0 +1,17 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lavka_Matie.Windows.ConfirmWindow"
+        Title="Подтверждение"
+        Width="420"
+        Height="160"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False"
+        >
+  <Grid Margin="16" RowDefinitions="*,Auto">
+    <TextBlock x:Name="messageText" Grid.Row="0" TextWrapping="Wrap" VerticalAlignment="Center" />
+    <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="12">
+      <Button x:Name="yesButton" Content="Да" MinWidth="88" Click="yesOnClick" />
+      <Button x:Name="noButton" Content="Нет" MinWidth="88" Click="noOnClick" />
+    </StackPanel>
+  </Grid>
+</Window>

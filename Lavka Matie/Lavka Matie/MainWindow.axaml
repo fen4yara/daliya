@@ -1,0 +1,181 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lavka_Matie.MainWindow"
+        Title="Матье"
+        Width="1280"
+        Height="800"
+        MinWidth="1280"
+        MinHeight="800"
+        MaxWidth="1280"
+        MaxHeight="800"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False"
+        WindowDecorations="None"
+        Background="#FFF5F5F5">
+  <Grid RowDefinitions="40,*">
+    <Border Grid.Row="0"
+            Background="#FF3A3A3A"
+            PointerPressed="titleBarOnPointerPressed">
+      <Grid ColumnDefinitions="*,Auto,Auto" Margin="12,0">
+        <TextBlock Grid.Column="0"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   Text="Матье" />
+        <Button x:Name="minimizeButton"
+                Grid.Column="1"
+                Width="96"
+                Height="28"
+                Margin="0,0,8,0"
+                VerticalAlignment="Center"
+                Content="Свернуть"
+                Click="minimizeOnClick" />
+        <Button x:Name="closeButton"
+                Grid.Column="2"
+                Width="96"
+                Height="28"
+                VerticalAlignment="Center"
+                Content="Закрыть"
+                Click="closeOnClick" />
+      </Grid>
+    </Border>
+
+    <Grid Grid.Row="1" ColumnDefinitions="240,*">
+      <Border Grid.Column="0"
+              Background="#FFE8E8E8"
+              BorderBrush="#FFBDBDBD"
+              BorderThickness="0,0,1,0">
+        <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,Auto" Margin="12">
+          <Border Grid.Row="0"
+                  Height="96"
+                  Margin="0,12,0,8"
+                  Background="White"
+                  BorderBrush="#FF9E9E9E"
+                  BorderThickness="1"
+                  ClipToBounds="True">
+            <Image x:Name="logoImage"
+                   Stretch="Uniform"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center" />
+          </Border>
+          <TextBlock x:Name="userGreeting"
+                     Grid.Row="1"
+                     Margin="0,0,0,12"
+                     FontSize="12"
+                     TextWrapping="Wrap"
+                     Foreground="#444" />
+          <StackPanel Grid.Row="3" Spacing="10">
+            <Button Height="40"
+                    Content="Добавить услугу"
+                    Click="addServiceOnClick" />
+            <Button Height="40"
+                    Content="Квалификация мастеров"
+                    Click="qualificationOnClick" />
+          </StackPanel>
+          <Button Grid.Row="4"
+                  Height="40"
+                  Margin="0,12,0,0"
+                  Content="Услуги"
+                  Click="refreshOnClick" />
+          <Button Grid.Row="5"
+                  Height="40"
+                  Margin="0,8,0,0"
+                  Content="Выход"
+                  Click="exitOnClick" />
+        </Grid>
+      </Border>
+
+      <Grid Grid.Column="1" RowDefinitions="Auto,*,Auto">
+        <Grid Grid.Row="0"
+              Margin="16,16,16,8"
+              ColumnDefinitions="Auto,Auto,*,Auto">
+          <Button x:Name="customTabButton"
+                  Grid.Column="0"
+                  Width="160"
+                  Height="44"
+                  Content="Кастом"
+                  Click="customTabOnClick" />
+          <Button x:Name="cosplayTabButton"
+                  Grid.Column="1"
+                  Width="160"
+                  Height="44"
+                  Margin="12,0,0,0"
+                  Content="Косплей"
+                  Click="cosplayTabOnClick" />
+        </Grid>
+
+        <Grid Grid.Row="1"
+              Margin="16,0,16,8"
+              ColumnDefinitions="*,300">
+          <Border Grid.Column="0"
+                  Padding="12"
+                  Background="White"
+                  BorderBrush="#FF9E9E9E"
+                  BorderThickness="1">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+              <StackPanel x:Name="servicesStack" />
+            </ScrollViewer>
+          </Border>
+
+          <StackPanel Grid.Column="1"
+                      Margin="16,0,0,0"
+                      Spacing="12">
+            <TextBlock Text="Поиск" />
+            <TextBox x:Name="searchBox"
+                     PlaceholderText="Название или описание"
+                     LostFocus="filtersOnChanged"
+                     KeyDown="searchOnKeyDown" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+              <StackPanel Grid.Column="0" Spacing="6">
+                <TextBlock Text="Коллекция" />
+                <ComboBox x:Name="collectionCombo"
+                          MinHeight="36"
+                          SelectionChanged="collectionOnSelectionChanged">
+                  <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                      <TextBlock Text="{Binding display}"
+                                 Foreground="#FF212121"
+                                 TextTrimming="CharacterEllipsis" />
+                    </DataTemplate>
+                  </ComboBox.ItemTemplate>
+                </ComboBox>
+              </StackPanel>
+              <StackPanel Grid.Column="1" Spacing="6">
+                <TextBlock Text="Алфавит" />
+                <ComboBox x:Name="sortCombo"
+                          MinHeight="36"
+                          SelectedIndex="0"
+                          SelectionChanged="sortOnSelectionChanged">
+                  <ComboBoxItem Content="А → Я" />
+                  <ComboBoxItem Content="Я → А" />
+                </ComboBox>
+              </StackPanel>
+            </Grid>
+            <StackPanel HorizontalAlignment="Center"
+                        Orientation="Horizontal"
+                        Spacing="24">
+              <Button Width="56"
+                      Height="56"
+                      Content="◀"
+                      FontSize="28"
+                      Click="prevPageOnClick" />
+              <Button Width="56"
+                      Height="56"
+                      Content="▶"
+                      FontSize="28"
+                      Click="nextPageOnClick" />
+            </StackPanel>
+          </StackPanel>
+        </Grid>
+
+        <TextBlock x:Name="pageInfoText"
+                   Grid.Row="2"
+                   Margin="0,0,24,16"
+                   HorizontalAlignment="Right"
+                   VerticalAlignment="Bottom"
+                   FontSize="14"
+                   Text="0-0 из 0" />
+      </Grid>
+    </Grid>
+  </Grid>
+</Window>

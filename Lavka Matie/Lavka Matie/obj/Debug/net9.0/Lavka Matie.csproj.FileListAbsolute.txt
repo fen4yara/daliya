@@ -1,0 +1,170 @@
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Lavka Matie.exe
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Lavka Matie.deps.json
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Lavka Matie.runtimeconfig.json
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Lavka Matie.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Lavka Matie.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Base.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Controls.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.DesignerSupport.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Dialogs.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Markup.Xaml.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Markup.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Metal.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.MicroCom.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.OpenGL.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Vulkan.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Desktop.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Fonts.Inter.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.FreeDesktop.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.FreeDesktop.AtSpi.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.HarfBuzz.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Native.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Remote.Protocol.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Skia.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Themes.Fluent.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Win32.Automation.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Win32.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.X11.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\AvaloniaUI.DiagnosticsSupport.Avalonia.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\HarfBuzzSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Humanizer.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\MicroCom.Runtime.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Microsoft.IO.RecyclableMemoryStream.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Npgsql.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\SkiaSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.CodeDom.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Tmds.DBus.Protocol.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-arm64\native\av_libglesv2.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x64\native\av_libglesv2.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x86\native\av_libglesv2.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\osx\native\libAvaloniaNative.dylib
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-x86\native\libHarfBuzzSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-arm64\native\libHarfBuzzSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x64\native\libHarfBuzzSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x86\native\libHarfBuzzSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-arm\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-arm64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-loongarch64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-riscv64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-x64\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\linux-x86\native\libSkiaSharp.so
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\osx\native\libSkiaSharp.dylib
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-arm64\native\libSkiaSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-arm64\native\libSkiaSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x64\native\libSkiaSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x64\native\libSkiaSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x86\native\libSkiaSharp.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\runtimes\win-x86\native\libSkiaSharp.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.csproj.AssemblyReference.cache
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Avalonia\Resources.Inputs.cache
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Avalonia\resources
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.GeneratedMSBuildEditorConfig.editorconfig
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.AssemblyInfoInputs.cache
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.AssemblyInfo.cs
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.csproj.CoreCompileInputs.cache
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Ma.959D49C4.Up2Date
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\refint\Lavka Matie.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.pdb
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\Lavka Matie.genruntimeconfig.cache
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\obj\Debug\net9.0\ref\Lavka Matie.dll
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Assats\Logo.png
+F:\moe\квалик типо демо\Lavka Matie\Lavka Matie\bin\Debug\net9.0\Avalonia.Controls.DataGrid.dll

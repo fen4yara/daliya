@@ -1,0 +1,81 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lavka_Matie.Windows.ServiceEditorWindow"
+        Title="Услуга"
+        Width="580"
+        Height="720"
+        WindowStartupLocation="CenterOwner"
+        CanResize="True"
+        MinWidth="520"
+        MinHeight="640"
+        >
+  <ScrollViewer VerticalScrollBarVisibility="Auto">
+    <StackPanel Margin="16" Spacing="10">
+      <TextBlock FontWeight="Bold" Text="Основное" />
+      <TextBlock Text="Название" />
+      <TextBox x:Name="nameBox" />
+      <TextBlock Text="Описание" />
+      <TextBox x:Name="descriptionBox" AcceptsReturn="True" Height="100" TextWrapping="Wrap" />
+      <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+        <StackPanel Grid.Column="0">
+          <TextBlock Text="Цена (₽)" />
+          <TextBox x:Name="priceBox" />
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+          <TextBlock Text="Длительность (мин)" />
+          <TextBox x:Name="durationBox" />
+        </StackPanel>
+      </Grid>
+      <StackPanel Orientation="Horizontal" Spacing="24">
+        <CheckBox x:Name="customCheck" Content="Кастомизация" />
+        <CheckBox x:Name="cosplayCheck" Content="Косплей" />
+      </StackPanel>
+      <TextBlock Text="Путь или URL к фото (сохраняется как первая запись в фото услуги)" />
+      <TextBox x:Name="photoPathBox" PlaceholderText="например, Assats\sample.png" />
+      <TextBlock FontWeight="Bold" Margin="0,8,0,0" Text="Коллекции" />
+      <StackPanel x:Name="collectionsPanel" Spacing="6" />
+      <TextBlock FontWeight="Bold" Margin="0,8,0,0" Text="Мастера" />
+      <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+        <ComboBox x:Name="masterCombo" Grid.Column="0">
+          <ComboBox.ItemTemplate>
+            <DataTemplate>
+              <TextBlock Text="{Binding display}"
+                         Foreground="#FF212121"
+                         TextTrimming="CharacterEllipsis" />
+            </DataTemplate>
+          </ComboBox.ItemTemplate>
+        </ComboBox>
+        <Button Grid.Column="1" Content="Привязать" Click="linkMasterOnClick" />
+      </Grid>
+      <ListBox x:Name="mastersList"
+               MinHeight="140"
+               Height="140"
+               Background="White"
+               BorderBrush="#FFBDBDBD"
+               BorderThickness="1"
+               Foreground="#FF212121">
+        <ListBox.Styles>
+          <Style Selector="ListBoxItem">
+            <Setter Property="Foreground" Value="#FF212121" />
+            <Setter Property="Padding" Value="8,6" />
+          </Style>
+        </ListBox.Styles>
+        <ListBox.ItemTemplate>
+          <DataTemplate>
+            <TextBlock Text="{Binding label}"
+                       Foreground="#FF212121"
+                       TextWrapping="Wrap" />
+          </DataTemplate>
+        </ListBox.ItemTemplate>
+      </ListBox>
+      <Button HorizontalAlignment="Left" Content="Отвязать выбранного" Click="unlinkMasterOnClick" />
+      <StackPanel Margin="0,16,0,0"
+                  HorizontalAlignment="Right"
+                  Orientation="Horizontal"
+                  Spacing="10">
+        <Button MinWidth="100" Content="Сохранить" Click="saveOnClick" />
+        <Button MinWidth="100" Content="Отмена" Click="cancelOnClick" />
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</Window>
